@@ -1,21 +1,20 @@
 # Ashish Kumar | Portfolio
 
-Personal portfolio website: https://ashishjha2910.github.io
+Live site: https://ashishjha2910.github.io
 
-The live site is published from this repository using GitHub Pages. Its current HTML references the shared logo assets and resume in the [portfolio source repository](https://github.com/ashishjha2910/portfolio).
+Information Security / Infrastructure Intern on the CDN & WAF team at Times Internet, working with Akamai CDN, WAF and Zero Trust access (EAA) and building Python automation for DNS, certificate and infrastructure operations.
 
-## About
-Information Security / Infrastructure Intern at Times Internet, with a focus on CDN operations, zero-trust access, infrastructure automation and internal tooling. Computer Science graduate with a Java and Spring Boot backend foundation.
+This repository is the single source for the site: the page, its logos and the resume all live here and are published with GitHub Pages.
 
 ## Built with
-- HTML5, CSS and JavaScript
-- Responsive single-page layout
-- Light and dark themes
+- HTML, CSS and a little JavaScript, no framework
+- Responsive single-page layout with light and dark themes
 - GitHub Pages
 
-## Source and assets
-- [Portfolio source](https://github.com/ashishjha2910/portfolio)
-- [Resume PDF](https://github.com/ashishjha2910/portfolio/blob/main/resume.pdf)
+## Contents
+- `index.html` — the site
+- `assets/logos/` — logos used on the page
+- `resume.pdf` — current resume
 
 ## Contact
 - Email: ashishdss258@gmail.com
